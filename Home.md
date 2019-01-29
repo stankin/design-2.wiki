@@ -22,10 +22,20 @@
 
 ## Лабораторные работы
 
-Изучение нотации универсального объектно-ориентированного языка моделирования UML
+* **[Лабораторная 1](https://github.com/stankin/design-2019/wiki/lab1) Разметка личной страницы, разработка UML Use Case**
 
-Разработка и уточнение диаграммы прецедентов подсистемы (нотация UML)
+* **[Лабораторная 2](https://github.com/stankin/design-2019/wiki/lab1) Заполнение личной страницы, разработка UML Class**
 
-Разработка диаграммы классов (нотация UML), моделирующей структуру базы данных подсистемы
+* **[Лабораторная 3](https://github.com/stankin/design-2019/wiki/lab1) Реализация мини-приложения SPA, разработка UML Sequence**
 
-Доработка диаграммы классов (нотация UML) для подсистемы АСУП (АСУТП). Дополнение диаграммы классов функциями подсистемы.
+* **[Лабораторная 4](https://github.com/stankin/design-2019/wiki/lab1) Реализация приложения на Angular 7, разработка UML Component**
+
+* **[Лабораторная 5](https://github.com/stankin/design-2019/wiki/lab1) Разработка алгоритма и описания процедуры в выбранном проекте**
+
+* **[Лабораторная 6](https://github.com/stankin/design-2019/wiki/lab1) Разработка процедуры на JS в выбранном проекте**
+
+* **[Лабораторная 7](https://github.com/stankin/design-2019/wiki/lab1) Разработка unit-теста процедуры в выбранном проекте**
+
+## Ресурсы для самостоятельного изучения
+
+[Площадки для тренировок](https://geekbrains.ru/posts/resources_for_programming_practice?utm_source=email&utm_medium=email&utm_campaign=Digest_p_29.01.19&utm_term=786721&utm_content=DIGEST&sc_src=email_786721&sc_lid=66533883&sc_uid=mO09oy7314&sc_llid=73701&sc_customer=)
