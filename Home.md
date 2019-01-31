@@ -39,6 +39,9 @@
 
 * **[Лабораторная 7](https://github.com/stankin/design-2019/wiki/lab1) Разработка unit-теста процедуры в выбранном проекте**
 
+## Экзамен
+[Вопросы к экзамену](https://github.com/stankin/design-2019/wiki/%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B)
+
 ## Ресурсы для самостоятельного изучения
 
 [Площадки для тренировок](https://geekbrains.ru/posts/resources_for_programming_practice?utm_source=email&utm_medium=email&utm_campaign=Digest_p_29.01.19&utm_term=786721&utm_content=DIGEST&sc_src=email_786721&sc_lid=66533883&sc_uid=mO09oy7314&sc_llid=73701&sc_customer=)
