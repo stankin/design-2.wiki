@@ -42,3 +42,9 @@
 ## Ресурсы для самостоятельного изучения
 
 [Площадки для тренировок](https://geekbrains.ru/posts/resources_for_programming_practice?utm_source=email&utm_medium=email&utm_campaign=Digest_p_29.01.19&utm_term=786721&utm_content=DIGEST&sc_src=email_786721&sc_lid=66533883&sc_uid=mO09oy7314&sc_llid=73701&sc_customer=)
+
+[Software Risk Management](http://www.namcook.com/Working-srm-Examples.html)
+
+[Rational Unfied Process](https://en.wikipedia.org/wiki/Rational_Unified_Process)
+
+[Анализ методов Agile](https://www.intuit.ru/studies/courses/3505/747/lecture/26301?page=2)
