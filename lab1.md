@@ -29,7 +29,9 @@
 
 * освоена [работа с личным репозиторием и основными CASE-инструментами](https://github.com/stankin/design-2018/wiki/lab-1)
 
-* сформированы примеры и [выбран прецедент для описания](https://github.com/stankin/design-2019/wiki/sem1)
+* освоены [основные приемы](https://github.com/stankin/oop-2018/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-%E2%84%962-(%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BF%D1%80%D0%B5%D1%86%D0%B5%D0%B4%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)) преобразования диаграмм IDEF0 в UML USE Case
+
+* сформированы [примеры концептуальных отношений и выбран прецедент для описания](https://github.com/stankin/design-2019/wiki/sem1)
 
 ### 6. Постусловия (post-conditions)
 > что является успешным результатом?
