@@ -33,17 +33,17 @@
 
 * **[Лабораторная 1](https://github.com/stankin/design-2019/wiki/lab1) Разметка личной страницы, разработка UML Use Case**
 
-* **[Лабораторная 2](https://github.com/stankin/design-2019/wiki/lab1) Заполнение личной страницы, разработка UML Class**
+* **[Лабораторная 2](https://github.com/stankin/design-2019/wiki/lab2) Заполнение личной страницы, разработка UML Class**
 
-* **[Лабораторная 3](https://github.com/stankin/design-2019/wiki/lab1) Реализация мини-приложения SPA, разработка UML Sequence**
+* **[Лабораторная 3](https://github.com/stankin/design-2019/wiki/lab3) Реализация мини-приложения SPA, разработка UML Sequence**
 
-* **[Лабораторная 4](https://github.com/stankin/design-2019/wiki/lab1) Реализация приложения на Angular 7, разработка UML Component**
+* **[Лабораторная 4](https://github.com/stankin/design-2019/wiki/lab4) Реализация приложения на Angular 7, разработка UML Component**
 
-* **[Лабораторная 5](https://github.com/stankin/design-2019/wiki/lab1) Разработка алгоритма и описания процедуры в выбранном проекте**
+* **[Лабораторная 5](https://github.com/stankin/design-2019/wiki/lab5) Разработка алгоритма и описания процедуры в выбранном проекте**
 
-* **[Лабораторная 6](https://github.com/stankin/design-2019/wiki/lab1) Разработка процедуры на JS в выбранном проекте**
+* **[Лабораторная 6](https://github.com/stankin/design-2019/wiki/lab6) Разработка процедуры на JS в выбранном проекте**
 
-* **[Лабораторная 7](https://github.com/stankin/design-2019/wiki/lab1) Разработка unit-теста процедуры в выбранном проекте**
+* **[Лабораторная 7](https://github.com/stankin/design-2019/wiki/lab7) Разработка unit-теста процедуры в выбранном проекте**
 
 ## Экзамен
 
