@@ -41,11 +41,11 @@
 
 * **[Лабораторная 1](https://github.com/stankin/design-2019/wiki/Лабораторная-работа-1.-Разметка-личной-страницы,-разработка-UML-диаграммы-прецедентов) Разметка личной страницы, разработка UML Use Case**
 
-* **[Лабораторная 2](https://github.com/stankin/design-2019/wiki/lab2) Заполнение личной страницы, разработка UML Class**
+* **[Лабораторная 2](https://github.com/stankin/design-2019/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-2.-%D0%97%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D0%B9-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B,-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-UML-Class) Заполнение личной страницы, разработка UML Class**
 
 * **[Лабораторная 3](https://github.com/stankin/design-2019/wiki/lab3) Реализация мини-приложения SPA, разработка UML Sequence**
 
-* **[Лабораторная 4](https://github.com/stankin/design-2019/wiki/lab4) Реализация приложения на Angular 7, разработка UML Component**
+* **[Лабораторная 4](https://github.com/stankin/design-2019/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-4.-%D0%A0%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BD%D0%B0-Angular-7,-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-UML-Component) Реализация приложения на Angular 7, разработка UML Component**
 
 * **[Лабораторная 5](https://github.com/stankin/design-2019/wiki/lab5) Разработка алгоритма и описания процедуры в выбранном проекте**
 
