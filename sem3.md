@@ -16,3 +16,41 @@
 > [Классификация прототипов](https://github.com/stankin/oop-2017/wiki/%D0%9A%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D0%BE%D0%B2)
 
 > [Прототипирование на "живом" проекте в Яндекс](https://events.yandex.ru/lib/talks/304/), [MVP](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE_%D0%B6%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%BF%D0%BE%D1%81%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82) и [правильный прототип на JSON](https://jhupanen.github.io/)
+
+
+***
+
+###  Требования к программе для работы с диаграммами от [Заведеевой Т.В.](https://fxkk44.github.io/) [ИДБ-15-12](https://github.com/stankin/design-2019/wiki/%D0%98%D0%94%D0%91_15_12)
+**[На примере функционала creately.com](https://creately.com/tour)**
+
+1. Программа для работы с диаграммами должна поддерживать форматы UML (Class, Use Case), IDEF0, DFD как минимум. 
+
+![](https://pp.userapi.com/c846418/v846418947/1b0e73/iRg8t04s9DI.jpg)
+
+2. При создании диаграммы пользователю должны быть предложены именно те объекты, которые соответствуют выбранной диаграмме. 
+
+![](https://pp.userapi.com/c846418/v846418947/1b0e65/zE47VRi_ddY.jpg)
+
+3. Диаграмму можно как написать кодом, так и нарисовать, размещая на холсте предложенные объекты. 
+
+![](https://pp.userapi.com/c846418/v846418947/1b0e7a/zcDVFiAFm8c.jpg)
+![](https://pp.userapi.com/c846418/v846418947/1b0e6c/76kEpownVSU.jpg)
+
+4. Программа должна обладать достаточно удобным интерфейсом, чтобы пользователь мог быстро изменить мелкие детали. 
+
+![](https://pp.userapi.com/c852024/v852024223/c4dad/D7GpFjTDq3A.jpg)
+![](https://creately.com/images/images-mobile/tour/Connector-types.gif)
+
+5. Программа должна позволять группировать и выравнивать объекты для более быстрой работы с большим количеством элементов. 
+
+![](https://creately.com/images/images-mobile/tour/Aligned.gif)
+
+6. Совместная работа в реальном времени позволит избежать неприятного ожидания при работе командой. 
+
+![](https://creately.com/images/images-mobile/tour/collaboration.gif)
+
+7. Программа должна поддерживать управление версиями, чтобы не было необратимых последствий и легче было справляться с изменениями требований. 
+
+8. Программа должна уметь экспортировать созданные диаграммы в форматы .jpg/.pdf/.svg.
+
+9. Программа должна уметь [конвертировать форматы](https://cyberleninka.ru/article/v/preobrazovanie-idef3-modeley-v-uml-diagrammy-dlya-avtomatizirovannogo-sinteza-imitatsionnyh-modeley) диаграмм.
