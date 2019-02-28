@@ -94,4 +94,6 @@
 
 [Анализ методов Agile](https://www.intuit.ru/studies/courses/3505/747/lecture/26301?page=2)
 
+[Каталог паттернов проектирования](https://refactoring.guru/ru/design-patterns/catalog)
+
 [Абсурд (выявление чуши)](https://newochem.ru/nauka/o-vospriyatii-i-vyyavlenii-psevdo-intellektualnoj-chushi/?fbclid=IwAR1sy_o7laVpVezb8LsX5mEMDOBmw4oP2f4BbZPPpZRj49Y7atXtYLYfITo)
