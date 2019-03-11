@@ -1,1 +1,0 @@
-https://litresp.ru/chitat/ru/%D0%9B/leonenkov-aleksandr/samouchitelj-uml/10 - диаграмма компонентов (простым языком)
