@@ -37,9 +37,7 @@
 
 ![pic1](https://pp.userapi.com/c854128/v854128971/1c672/EOpleCLYasE.jpg)  
 !
-[text]
-(link.jpg)
-![text](link.jpg)
+
 
 _Рис. 1. Пример диаграммы классов_
 
