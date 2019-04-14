@@ -76,6 +76,6 @@
 
 1. [Studme](https://studme.org/163945/informatika/osnovnye_ponyatiya_sistem_massovogo_obsluzhivaniya)
 2. [Kvodo - очередь](http://kvodo.ru/queue.html)
-3. [http://kvodo.ru/deque.html](Kvodo - Дек)
+3. [Kvodo - Дек](http://mvblog.ru/archives/312/)
 4. [Mvblog](http://mvblog.ru/archives/312/)
 
