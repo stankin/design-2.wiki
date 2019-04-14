@@ -72,7 +72,8 @@
 
 В качестве приоритета может выступать что угодно, и зависит от того, для каких целей используется очередь [4].
 
-Список используемых источников:
+
+## **Список используемых источников:**
 
 1. [Studme](https://studme.org/163945/informatika/osnovnye_ponyatiya_sistem_massovogo_obsluzhivaniya)
 2. [Kvodo - очередь](http://kvodo.ru/queue.html)
