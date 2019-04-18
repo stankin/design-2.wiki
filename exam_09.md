@@ -504,3 +504,5 @@ _Рис. 14. Таблица примеров стилей имён._
 
 `<gangster name="George &quot;Shotgun&quot; Ziegler">`
 
+ #  3. **Основные сходства UML & XML.**
+
