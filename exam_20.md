@@ -88,7 +88,7 @@ Rational Rose - мощное CASE-средство для проектирова
 3. [Статья "TDD — разработка через тестирование"](https://web-creator.ru/articles/about_tdd)
 4. [Сайт "Википедия"](https://ru.wikipedia.org/wiki/Диаграмма_прецедентов)
 5. [Статья "UML диаграммы в Rational Rose"](http://www.interface.ru/fset.asp?Url=/rational/diag_uml.htm)
-6.[Презентация "UML 2 Основной набор моделей унифицированного процесса"](https://allyslide.com/ru/presentation/UML-2-osnovnoj-nabor-modelej-unificirovannogo-processa)
+6. [Презентация "UML 2 Основной набор моделей унифицированного процесса"](https://allyslide.com/ru/presentation/UML-2-osnovnoj-nabor-modelej-unificirovannogo-processa)
 7. [Сайт "НОУ ИНТУИТ"](https://www.intuit.ru/studies/courses/1007/229/lecture/5962?page=2)
 
 > Выполнили: Поляков М., Майорко Д., Головцов В. - ИДБ-15-13
