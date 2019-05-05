@@ -7,8 +7,22 @@ XSD имеет ряд преимуществ перед более ранним�
 **Комплексный тип данных** - тип данных, который может содержать другие элементы и/или атрибуты.
 
 В XSD описывается как complexType [1].  
-Пример:  
-```<xs:element name="note">
+Синтаксис:
+```
+<extension
+ id=идентификатор
+ base=QName
+ любые атрибуты
+ >
+
+ (annotation?, ((group | all | choice | sequence)?,
+ ((attribute | attributeGroup)*, anyAttribute?)))
+
+</extension>
+```
+Пример использования элемента:  
+```
+<xs:element name="note">
   <xs:complexType>
     <xs:sequence>
       <xs:element name="to" type="xs:string"/>
