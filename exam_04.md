@@ -31,4 +31,4 @@
 ## Список используемых источников:
 1. [Интернет-книга "Моделирование на UML"](http://book.uml3.ru/about)
 2. [Леоненков А. Самоучитель по UML](https://www.e-reading.club/chapter.php/33640/37/Leonenkov_-_Samouchitel%27_UML.html)
-
+3. [Сайт Интуит. Введение в UML. Виды диаграмм UML.](https://www.intuit.ru/studies/courses/1007/229/lecture/5954)
