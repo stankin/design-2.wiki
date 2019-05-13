@@ -48,3 +48,4 @@
 2. [Сайт Codenet "Инкапсуляция, полиморфизм, наследование"](http://www.codenet.ru/progr/cpp/ipn.php)
 3. [Сайт Академик "Экземпляр (программирование")](https://dic.academic.ru/dic.nsf/ruwiki/1208500)
 4. [GitHub flexberry.github.io](https://flexberry.github.io/ru/fd_activity-diagram.html)
+5. [Сайт IT-GOST.RU. Теория и практика UML. Диаграмма деятельности](http://it-gost.ru/articles/view_articles/96)
