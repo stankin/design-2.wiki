@@ -43,6 +43,4 @@
 1. [Сайт Studyfiles "Полиморфизм (программирование)."](https://studfiles.net/preview/5124065/)
 2. [Сайт Codenet "Инкапсуляция, полиморфизм, наследование"](http://www.codenet.ru/progr/cpp/ipn.php)
 3. [Сайт Академик "Экземпляр (программирование")](https://dic.academic.ru/dic.nsf/ruwiki/1208500)
-4. [Интернет-книга "Моделирование на UML."](http://book.uml3.ru/about)
-5. [Леоненков А. Самоучитель по UML.](https://www.e-reading.club/chapter.php/33640/37/Leonenkov_-_Samouchitel%27_UML.html)
-6. [Сайт Интуит. Введение в UML. Виды диаграмм UML.](https://www.intuit.ru/studies/courses/1007/229/lecture/5954)
+4. [GitHub flexberry.github.io](https://flexberry.github.io/ru/fd_activity-diagram.html)
