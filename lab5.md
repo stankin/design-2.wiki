@@ -30,7 +30,7 @@
 
 * выбран проект и сформулирована [пользовательская история (User Story)](https://github.com/stankin/design-2019/wiki/sem3) к выбранному эпику для реализации в ходе деловой игры
 
-* выбрана [задача](https://docs.google.com/spreadsheets/d/1LbvUYrrb-ricUMezJoiG2STQVP5nV3I4KV934DBN3Jw/edit) для реализации в ходе деловой игры
+* выбрана [задача](https://docs.google.com/spreadsheets/d/1LVc-pOId5t30_0sud0J-u1Ka3cMVfimisggJz3Rm4L0/edit#gid=0) для реализации в ходе деловой игры
 
 ### 6. Постусловия (post-conditions)
 
