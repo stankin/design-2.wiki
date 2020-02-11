@@ -28,7 +28,12 @@
 
 * выбраны роль и [эпик](https://medium.com/product-design/%D1%82%D0%B5%D0%BC%D0%B0-%D1%8D%D0%BF%D0%B8%D0%BA%D0%B0-%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%B0-story-mapping-4e9dbb9b5050) из [имеющегося набора задач теоретической части](https://github.com/stankin/oop-2018/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B8-%D1%82%D0%B5%D0%BE%D1%80%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D0%B8)
 
-* выбран проект и сформулирована [пользовательская история (User Story)](https://github.com/stankin/design-2019/wiki/sem3) к выбранному эпику для реализации в ходе деловой игры
+* выбран проект:
+  * [визуализации моделей](https://github.com/stankin/oop-app), 
+  * [служебных функций работы с данными моделей](https://github.com/stankin/oop-model) или 
+  * [служебных функций статистики](https://github.com/stankin/oop-stat)
+
+* сформулирована [пользовательская история (User Story)](https://github.com/stankin/design-2019/wiki/sem3) к выбранному эпику для реализации в ходе деловой игры
 
 * выбрана [задача](https://docs.google.com/spreadsheets/d/1LVc-pOId5t30_0sud0J-u1Ka3cMVfimisggJz3Rm4L0/edit#gid=0) для реализации в ходе деловой игры
 
