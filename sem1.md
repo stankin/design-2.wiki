@@ -17,7 +17,7 @@
 ## ИДБ-16-05
 
 1. [Морозов Виктор](https://github.com/MorozovViktor/MorozovV.github.io), [Касимовский Алексей](https://github.com/kasimovskiy/github.io/wiki/VKR), [Тараненко Андрей](https://github.com/kilzone007/kilzone007.github.io/wiki/labs-2019), [Глазунов Николай](https://github.com/GlazunovN/GlazunovN.github.io/wiki/labs-2019), [Ларин Николай](https://github.com/UNKNOWN/wiki/labs-2019), [Анисимова Полина](https://github.com/UNKNOWN/wiki/labs-2019)
-  * Правильный общее-частное:     
+  * Правильный общее-частное: Организация - отдел - сотрудник  
   * Неправильное общее-частное: Монитор - экран - мышь    
   * Правильное целое-часть: Компьютер - системный блок - видеокарта
   * Неправильное целое-часть: Человек - медведь - свинья
