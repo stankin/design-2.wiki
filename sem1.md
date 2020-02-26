@@ -87,7 +87,7 @@
  GTX 1070 - GTX 1070Ti - видеокарта.    
   * Исключение: 
 Браузер корректно отображает web-страницы, Internet Explorer с этим не справляется. 
-5. [Сурков К].(), [Бойкова А.](https://github.com/BoykovaAS/BoykovaAS), [Семионова А.](https://github.com/semionovaa/semionovaa), [Васильева А.](https://github.com/vasilevaAE/vasilevaAE-page),[Толокольникова А.](), 
+5. [Сурков К.](), [Бойкова А.](https://github.com/BoykovaAS/BoykovaAS), [Семионова А.](https://github.com/semionovaa/semionovaa), [Васильева А.](https://github.com/vasilevaAE/vasilevaAE-page),[Толокольникова А.](), 
   * Правильный общее-частное: 
 Еда - выпечка - булочка. 
   * Неправильное общее-частное:
@@ -120,7 +120,7 @@
   * Исключение: 
 Альбинизм. 
 
-2. [Бойкова А.](https://github.com/BoykovaAS/BoykovaAS), [Семионова А.](https://github.com/semionovaa/semionovaa), [Васильева А.](https://github.com/vasilevaAE/vasilevaAE-page),[Толокольникова А.](), [Сурков К].()
+2. [Бойкова А.](https://github.com/BoykovaAS/BoykovaAS), [Семионова А.](https://github.com/semionovaa/semionovaa), [Васильева А.](https://github.com/vasilevaAE/vasilevaAE-page),[Толокольникова А.](), [Сурков К.]()
   * Правильный общее-частное: 
 Еда - выпечка - булочка. 
   * Неправильное общее-частное:
