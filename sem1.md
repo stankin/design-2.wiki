@@ -24,7 +24,7 @@
   * Правильное абстрактное-конкретное: Небо - атмосфера - кислород
   * Неправильное абстрактное-конкретное: Мышление - мозг - глаз
   * Исключение: Можно производить деление двух чисел, но на ноль делить нельзя.
-2. [Семионова А.](https://github.com/semionovaa/semionovaa), [Васильева А.](https://github.com/vasilevaAE/vasilevaAE-page),[Бойкова А.](https://github.com/BoykovaAS/BoykovaAS), [Толокольникова А.](), [Сурков К].()
+2. [Семионова А.](https://github.com/semionovaa/semionovaa), [Васильева А.](https://github.com/vasilevaAE/vasilevaAE-page),[Бойкова А.](https://github.com/BoykovaAS/BoykovaAS), [Толокольникова А.](), [Сурков К.]()
   * Правильный общее-частное: 
 Еда - выпечка - булочка. 
   * Неправильное общее-частное:
