@@ -40,7 +40,7 @@
   * Исключение: 
 Все булочки с маком вкусные, кроме тех, что несвежие.
 
-[Маслихин Вадим](https://github.com/vmaslikhin1),[Соловьева Людмила](https://github.com/desmoll),[Лисица Захар](https://github.com/z-lis),[Ружейников Михаил](https://github.com/mihloruj),[Мавлетдинов Ринат](https://github.com/MavletdinovR)
+3. [Маслихин Вадим](https://github.com/vmaslikhin1),[Соловьева Людмила](https://github.com/desmoll),[Лисица Захар](https://github.com/z-lis),[Ружейников Михаил](https://github.com/mihloruj),[Мавлетдинов Ринат](https://github.com/MavletdinovR)
  * Правильный общее-частное: Поток - Группа - Студент  
   * Неправильное общее-частное: Университет - Ректорат - Студент   
   * Правильное целое-часть: Книга - Часть - Глава
