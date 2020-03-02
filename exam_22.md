@@ -79,7 +79,7 @@
 2. [Диаграммы развертывания](https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D1%80%D0%B0%D0%B7%D0%B2%D1%91%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 3. [Понятие узла](https://ru.wikipedia.org/wiki/%D0%A3%D0%B7%D0%B5%D0%BB_(UML))
 4. [Цели, преследуемые при разработке диаграммы развертывания](http://www.telenir.net/uchebniki/samouchitel_uml/p11.php)
-
+5. [Физические соединения](http://bourabai.kz/dbt/uml/ch26.htm)
 
 
 
