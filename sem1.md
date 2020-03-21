@@ -51,7 +51,7 @@
 
 ## ИДБ-16-06
 
-1. [Галиулин Фуркат](https://github.com/LsFurkat/LsFurkat.github.io) [Беседин Богдан](https://github.com/sggst)  [Куканова Марина]() [Якубова Вероника](https://github.com/Hoshi089) [Сурков Антон](https://github.com/CapitCamel)
+1. [Галиулин Фуркат](https://github.com/LsFurkat/LsFurkat.github.io) [Беседин Богдан](https://github.com/sggst)  [Куканова Марина]() [Якубова Вероника](https://github.com/Hoshi089) [Скворцов Антон](https://github.com/CapitCamel)
   * Правильный общее-частное: Cотрудник- разработчик- программист c# ;    
   * Неправильное общее-частное: Программист sql - база данных - 1с    
   * Правильное целое-часть: Приложение - модуль - процедура    
@@ -161,7 +161,7 @@
   * Исключение: 
 Никто не воробей кроме воробья и Капитана Джека Воробья.
 
-4. [Сурков Антон](https://github.com/CapitCamel) [Галиулин Фуркат](https://github.com/LsFurkat/LsFurkat.github.io) [Беседин Богдан](https://github.com/sggst)  [Куканова Марина]() [Якубова Вероника](https://github.com/Hoshi089) 
+4. [Скворцов Антон](https://github.com/CapitCamel) [Галиулин Фуркат](https://github.com/LsFurkat/LsFurkat.github.io) [Беседин Богдан](https://github.com/sggst)  [Куканова Марина]() [Якубова Вероника](https://github.com/Hoshi089) 
   * Правильный общее-частное: Cотрудник- разработчик- программист c# ;    
   * Неправильное общее-частное: Программист sql - база данных - 1с    
   * Правильное целое-часть: Приложение - модуль - процедура    
