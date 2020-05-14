@@ -36,7 +36,7 @@ _(Вывод)_ Процесс тестирования является одни
 
 
 ## Список литературы: 
-* `Тут будет источник на первый вопрос`
-* `Х. Электронный ресурс "a1qa" URL:https://www.a1qa.ru/blog/integratsionnoe-testirovanie-na-primere-realnogo-proekta(Дата обращения 10.05.2020)`
-* `Х. Электронный ресурс "TestMatick" URL:https://testmatick.com/ru/integratsionnoe-testirovanie-osnovnye-ponyatiya-harakternye-osobennosti-i-primer (Дата обращения 10.05.2020)`
+* `Тут будут источники, которыми пользовалась Аня`
+* `Электронный ресурс "a1qa" URL:https://www.a1qa.ru/blog/integratsionnoe-testirovanie-na-primere-realnogo-proekta(Дата обращения 10.05.2020)`
+* `Электронный ресурс "TestMatick" URL:https://testmatick.com/ru/integratsionnoe-testirovanie-osnovnye-ponyatiya-harakternye-osobennosti-i-primer (Дата обращения 10.05.2020)`
 
