@@ -68,7 +68,7 @@ _hasTassels
 set { 
 _hasTassels = _hasTassels || newValue 
 }
-}
+
  }
 ```
 
