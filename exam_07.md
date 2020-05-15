@@ -198,12 +198,16 @@ RUP использует итеративную модель разработк�
 
 
 **Список литературы:**
+
 1. Википедия, общие вводные данные по определениям
 https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%86%D0%B5%D0%B4%D0%B5%D0%BD%D1%82
+
 2. Понятие методолгии RUP и описание основных принципов
 https://qaevolution.ru/metodologiya-menedzhment/rup/
+
 3.Процессы и стадии RUP 
 https://habr.com/ru/sandbox/43802/
+
 4.Бабич А. В. Введение в UML // Интернет университет информационных технологий. 2008. URL: http://www.intuit.ru/studies/courses/1007/229/info
 
 
