@@ -28,13 +28,10 @@
 	<tbody>
 		<tr>
 			<td style="width:147.5pt">
-			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Участники</span></span></span></h3>
+			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Части полного описания прецедента</span></span></span></h3>
 			</td>
 			<td style="width:147.5pt">
-			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Действия</span></span></span></h3>
-			</td>
-			<td style="width:147.55pt">
-			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Ожидаемый результат</span></span></span></h3>
+			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Изображение</span></span></span></h3>
 			</td>
 		</tr>
 		<tr>
