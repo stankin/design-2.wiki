@@ -24,6 +24,44 @@
             Триггер (событие, стартующее прецедент)               
             Номинальная частота повторения прецедента            
             Продолжительность прецедента                                
+<table border="1" cellspacing="0" class="MsoTableGrid" style="border-collapse:collapse; border:solid windowtext 1.0pt; margin-left:36.0pt">
+	<tbody>
+		<tr>
+			<td style="width:147.5pt">
+			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Участники</span></span></span></h3>
+			</td>
+			<td style="width:147.5pt">
+			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Действия</span></span></span></h3>
+			</td>
+			<td style="width:147.55pt">
+			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Ожидаемый результат</span></span></span></h3>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:147.5pt">
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Сотрудник</span></span></span></h3>
+			</td>
+			<td style="width:147.5pt">
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной</span></span></span></h3>
+			</td>
+			<td style="width:147.55pt">
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Определение необходимой отчетности и назначение отвественного</span></span></span></h3>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:147.5pt">
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Система</span></span></span></h3>
+			</td>
+			<td style="width:147.5pt">
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Инструмент</span></span></span></h3>
+			</td>
+			<td style="width:147.55pt">
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Хранит данные о сотрудниках, дисциплинах, учениках</span></span></span></h3>
+			</td>
+		</tr>
+		
+	</tbody>
+</table>
 
 **<br> [Очередь в теории массового обслуживания](https://r1ban.ru/likbez/TMO.htm)** - это множество заявок, поступивших в систему массового обслуживания (СМО), обслуживание которых ещё не началось по причине занятости всех приборов в системе.
 
