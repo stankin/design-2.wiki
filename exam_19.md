@@ -99,7 +99,7 @@ RUP использует итеративную модель разработк�
 
 **Пример**
 
-![Пример4](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/exc.jpg)
+![Пример4](https://github.com/LsFurkat/LsFurkat.github.io/blob/master/exc.jpg?raw=true)
 
 ***
 ## Список литературы:
