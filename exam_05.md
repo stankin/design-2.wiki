@@ -54,7 +54,7 @@
 		</tr>
 		<tr>
 			<td style="width:147.5pt">
-			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Постусловия/span></span></span></h6>
+			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Постусловия</span></span></h6>
 			</td>
 			<td style="width:147.5pt">
 			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной5</span></span></span></h6>
