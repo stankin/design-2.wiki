@@ -17,7 +17,7 @@
 			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Идентификатор прецедента</span></span></span></h3>
 			</td>
 			<td style="width:147.5pt">
-			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной1</span></span></span></h3>
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">----</span></span></span></h3>
 			</td>
 		</tr>
 		<tr>
@@ -25,7 +25,7 @@
 			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Название прецедента</span></span></span></h3>
 			</td>
 			<td style="width:147.5pt">
-			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной2</span></span></span></h3>
+			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Эллипс с надписью</span></span></span></h3>
 			</td>
 		</tr>
 			<tr>
@@ -33,7 +33,7 @@
 			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Контекст</span></span></span></h4>
 			</td>
 			<td style="width:147.5pt">
-			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной3</span></span></span></h4>
+			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">---</span></span></span></h4>
 			</td>
 		</tr>	
 		<tr>
@@ -41,7 +41,7 @@
 			<h5 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Участники и цели</span></span></span></h5>
 			</td>
 			<td style="width:147.5pt">
-			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной3</span></span></span></h4>
+			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Человечек</span></span></span></h4>
 			</td>
 		</tr>
 		<tr>
@@ -49,7 +49,7 @@
 			<h5 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Предусловия</span></span></span></h5>
 			</td>
 			<td style="width:147.5pt">
-			<h5 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной4</span></span></span></h5>
+			<h5 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Стрелка с надписью</span></span></span></h5>
 			</td>
 		</tr>
 		<tr>
@@ -57,15 +57,15 @@
 			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Постусловия</span></span></h6>
 			</td>
 			<td style="width:147.5pt">
-			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной5</span></span></span></h6>
+			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Эллипс с надписью</span></span></span></h6>
 			</td>
 		</tr>
 		<tr>
 			<td style="width:147.5pt">
-			<h7 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">основной поток</span></span></span></h7>
+			<h7 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной поток</span></span></span></h7>
 			</td>
 			<td style="width:147.5pt">
-			<h7 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной6</span></span></span></h7>
+			<h7 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Стрелка с надписью</span></span></span></h7>
 			</td>
 		</tr>
 		<tr>
@@ -73,7 +73,7 @@
 			<h8 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Исключения</span></span></span></h8>
 			</td>
 			<td style="width:147.5pt">
-			<h8 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной7</span></span></span></h8>
+			<h8 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">---</span></span></span></h8>
 			</td>
 		</tr>
 		<tr>
@@ -81,7 +81,7 @@
 			<h9 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Альтернативы</span></span></span></h9>
 			</td>
 			<td style="width:147.5pt">
-			<h9 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной8</span></span></span></h9>
+			<h9 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Стрелка с надписью</span></span></span></h9>
 			</td>
 		</tr>
 		<tr>
@@ -89,7 +89,7 @@
 			<h10 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Временные параметры: Триггер (событие, стартующее прецедент), Номинальная частота повторения прецедента, Продолжительность прецедента</span></span></span></h10>
 			</td>
 			<td style="width:147.5pt">
-			<h10 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной9</span></span></span></h10>
+			<h10 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">---</span></span></span></h10>
 			</td>
 		</tr>
 </table>
