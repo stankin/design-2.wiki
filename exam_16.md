@@ -69,7 +69,7 @@ _(Вывод)_ Процесс тестирования является одни
 
 
 ## Список литературы: 
-* `Электронный ресурс "sigma" URL: http://sixsigmaonline.ru/baza-znanij/31-1-0-95 (Дата обращения 15.05.2020)
+* `Электронный ресурс "sigma" URL: http://sixsigmaonline.ru/baza-znanij/31-1-0-95 (Дата обращения 15.05.2020)`
 * `Электронный ресурс "a1qa" URL:https://www.a1qa.ru/blog/integratsionnoe-testirovanie-na-primere-realnogo-proekta(Дата обращения 10.05.2020)`
 * `Электронный ресурс "TestMatick" URL:https://testmatick.com/ru/integratsionnoe-testirovanie-osnovnye-ponyatiya-harakternye-osobennosti-i-primer (Дата обращения 10.05.2020)`
 
