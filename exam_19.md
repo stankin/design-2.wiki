@@ -87,6 +87,7 @@ RUP использует итеративную модель разработк�
 ## Список литературы:
 1. http://www.interface.ru/rational/rup01_t.htm
 2. https://ru.wikipedia.org/wiki/Rational_Unified_Process
+3. https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%86%D0%B5%D0%B4%D0%B5%D0%BD%D1%82
 
 ***
 
