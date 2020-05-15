@@ -56,20 +56,19 @@ class Cat {
     private var _hasTassels: Bool
 
    var isBestCat: Bool { 
-get {
-        		name == “Мурка”
-}
+      get {
+          name == “Мурка”
+      }
    }
 
    var hasTassels: Bool { 
-get { 
-_hasTassels
+      get { 
+          _hasTassels
+      }
+      set { 
+          _hasTassels = _hasTassels || newValue 
+   }
 }
-set { 
-_hasTassels = _hasTassels || newValue 
-}
-}
- }
 ```
 
 ### Семантическое соответствие понятий ООП и реляционной алгебры
