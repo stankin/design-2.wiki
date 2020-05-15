@@ -154,11 +154,11 @@ XML позволяет осуществлять разметку текстов�
 * Подробность. Хотя JSON менее подробный, чем XML, это не самый сжатый формат обмена данными.[Ссылка](https://pointschool.ru/chto-takoe-xml-i-json-ih-osobennosti/)
 
 
-СПИСОК ЛИТЕРАТУРЫ:
-[1](https://ru.wikipedia.org/wiki/Объектно-ориентированное_программирование)
-[2](https://habr.com/ru/post/463125/)
-[3](https://ru.wikipedia.org/wiki/Реляционная_алгебра)
-[4](https://zametkinapolyah.ru/kak-sozdavat-html-shablony-sajtov/zametki-o-xml-i-xlst/rasshiryaemyj-yazyk-razmetki-xml-sintaksis-xml-struktura-xml-dokumenta-primenenie-xml.html)
-[5](https://www.webmaze.ru/xml-vozmozhnosti-i-perspektivy/)
-[6](https://semantica.in/blog/format-json-chto-eto-takoe-kak-sozdat-i-otkryt-fajl.html)
-[7](https://pointschool.ru/chto-takoe-xml-i-json-ih-osobennosti/) 
+СПИСОК ЛИТЕРАТУРЫ: 
+* [Wikipedia](https://ru.wikipedia.org/wiki/Объектно-ориентированное_программирование)
+* [Habr](https://habr.com/ru/post/463125/)
+* [Wikipedia](https://ru.wikipedia.org/wiki/Реляционная_алгебра)
+* [Zametkinapolyah](https://zametkinapolyah.ru/kak-sozdavat-html-shablony-sajtov/zametki-o-xml-i-xlst/rasshiryaemyj-yazyk-razmetki-xml-sintaksis-xml-struktura-xml-dokumenta-primenenie-xml.html)
+* [Webmaze](https://www.webmaze.ru/xml-vozmozhnosti-i-perspektivy/)
+* [Semantica](https://semantica.in/blog/format-json-chto-eto-takoe-kak-sozdat-i-otkryt-fajl.html)
+* [Pointschool](https://pointschool.ru/chto-takoe-xml-i-json-ih-osobennosti/) 
