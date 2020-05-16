@@ -37,9 +37,7 @@ FMEA - систематизированная совокупность меро�
 
 Результаты анализа заносятся в специальную таблицу:
 
-![Таблица FMEA-анализа объекта](https://github.com/bobs4462/bobs4462.github.io/images/fmea_table.png?raw=true)
-
-Рис.1. Таблица FMEA-анализа объекта 
+![Таблица FMEA-анализа объекта](https://github.com/bobs4462/bobs4462.github.io/blob/master/images/fmea_table.png) 
 
 ### Применение при объектно-ориентированном подходе к анализу и проектированию
 
