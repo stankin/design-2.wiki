@@ -51,8 +51,7 @@
 ![](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/plantuml.png)
 _Данная диаграмма последовательности построена в рамках лабораторной работы №3 дисциплины "Проектирование информационных систем" при помощи онлайн-сервиса [PlantUML](https://github.com/IvanGPN/IvanGPN.github.IO/blob/master/textPlatnUML)._
 
-***
-ДОПИШИТЕ
+
 ### Основные элементы диаграммы последовательности UML
 
 ![](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/elements/actor.gif)
