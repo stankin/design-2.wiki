@@ -20,7 +20,7 @@ FMEA - систематизированная совокупность меро�
 стоить его исправление. Если отказ обнаруживается на поздних стадиях разработки
 или запуска продукта, его влияние становится значительно более ощутимым.
 
-![Диаграмма FMEA](https://github.com/bobs4462/bobs4462.github.io/images/fmea_diagram.png?raw=true)
+![Диаграмма FMEA](https://github.com/bobs4462/bobs4462.github.io/blob/master/images/fmea_diagram.png)
 
 ### Цель метода 
 
