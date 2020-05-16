@@ -54,10 +54,10 @@ _Данная диаграмма последовательности постр
 ***
 ДОПИШИТЕ
 ### Основные элементы диаграммы последовательности UML
-<div style="float: right">
-<img src="https://github.com/MaiorovP/MaiorovP.github.io/blob/master/elements/actor.gif"/>
-<p>**Actor** – экземпляр участника процесса (роль на диаграмме прецедентов).</p>
-</div>  
+
+![](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/elements/actor.gif)
+
+**Actor** – экземпляр участника процесса (роль на диаграмме прецедентов).
 
 ![](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/elements/Boundary.gif)
 
