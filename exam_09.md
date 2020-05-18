@@ -499,7 +499,7 @@ _Рис. 16. Таблица примеров стилей имён._
 ## Список литературы: 
 *  Электронный ресурс "StudFiles" URL:https://studfile.net/preview/2358840/page:4/ (Дата обращения 18.05.2020)`
 *  Электронный ресурс "Prog-cpp" URL:https://prog-cpp.ru/uml-classes/ (Дата обращения 18.05.2020)`
-*  Электронный ресурс "Vuzlit" URL:https://vuzlit.ru/1034735/yazyk_razmetki(Дата обращения 18.05.2020)`
+*  Электронный ресурс "Vuzlit" URL:https://vuzlit.ru/1034735/yazyk_razmetki  (Дата обращения 18.05.2020)`
 *  Электронный ресурс "Script-coding" URL:http://www.script-coding.com/XML.html (Дата обращения 18.05.2020)`
 *  Электронный ресурс "MSiter" URL:https://msiter.ru/tutorials/uchebnik-xml-dlya-nachinayushchih/xml-atributy (Дата обращения 18.03.2019)`
 *  Электронный ресурс "Interface" URL:http://www.interface.ru/home.asp?artId=4706 (Дата обращения 18.05.2020)`
