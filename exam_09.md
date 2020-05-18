@@ -516,6 +516,8 @@ _Рис. 14. Таблица примеров стилей имён._
 
 `<gangster name="George &quot;Shotgun&quot; Ziegler">` [4]
 
+# 3. UML и XML
+
 
 ## Список литературы: 
 * `1. Электронный ресурс "StudFiles" URL:https://studfiles.net/preview/2806643/page:4/ (Дата обращения 18.05.2020)`
