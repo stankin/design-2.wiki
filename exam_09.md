@@ -518,8 +518,8 @@ _Рис. 14. Таблица примеров стилей имён._
 
 
 ## Список литературы: 
-* `1. Электронный ресурс "StudFiles" URL:https://studfiles.net/preview/2806643/page:4/ (Дата обращения 18.03.2019)`
-* `2. Электронный ресурс "Vuzlit" URL:https://vuzlit.ru/1034735/yazyk_razmetki(Дата обращения 19.03.2019)`
-* `3. Электронный ресурс "Script-coding" URL:http://www.script-coding.com/XML.html (Дата обращения 19.03.2019)`
+* `1. Электронный ресурс "StudFiles" URL:https://studfiles.net/preview/2806643/page:4/ (Дата обращения 18.05.2020)`
+* `2. Электронный ресурс "Vuzlit" URL:https://vuzlit.ru/1034735/yazyk_razmetki(Дата обращения 18.05.2020)`
+* `3. Электронный ресурс "Script-coding" URL:http://www.script-coding.com/XML.html (Дата обращения 18.05.2020)`
 * `4. Электронный ресурс "MSiter" URL:https://msiter.ru/tutorials/uchebnik-xml-dlya-nachinayushchih/xml-atributy (Дата обращения 18.03.2019)`
 * `5. Электронный ресурс "Prog-cpp" URL:https://prog-cpp.ru/uml-classes/ (Дата обращения 18.05.2020)`
