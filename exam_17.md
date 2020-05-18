@@ -40,6 +40,6 @@
 Рис. 1. Изображение актера на UML-диаграмме
 
 ### Список литературы.
-[Основные понятия в ООП](https://medium.com/@annacherenshchykova/-98ffef738f1d)
-[ООП](https://www.intuit.ru/studies/courses/50/50/lecture/1492)
+[Основные понятия в ООП](https://medium.com/@annacherenshchykova/-98ffef738f1d)  
+[ООП](https://www.intuit.ru/studies/courses/50/50/lecture/1492)  
 [Основы UML](https://studopedia.su/18_4323_ob-ektno-orientirovanniy-analiz-sistem-osnovi-UML.html)
