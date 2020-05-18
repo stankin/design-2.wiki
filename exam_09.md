@@ -514,7 +514,7 @@ _Рис. 14. Таблица примеров стилей имён._
 
 либо использовать символы сущностей:
 
-`<gangster name="George &quot;Shotgun&quot; Ziegler">`
+`<gangster name="George &quot;Shotgun&quot; Ziegler">` [4]
 
 
 ## Список литературы: 
