@@ -94,3 +94,5 @@ M – число учитываемых входных факторов;
 
 ## Список использованных источников:
 1. [Сайт "Msiter"](https://msiter.ru/references/xsd-elements/complextype)
+
+2. [Информационно-справочный портал «НИР»] (http://www.sa.sibsiu.ru/nir/metod/51.php?id=5) 
