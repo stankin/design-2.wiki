@@ -42,7 +42,10 @@
 
 ![pic3](https://cf.ppt-online.org/files1/slide/x/xBCMguTVn0EhIeR54PfGbcwWNYAmvtO9H7ojkrqsK/slide-27.jpg)
 
-![pic4](https://www.intuit.ru/EDI/23_04_17_1/1492899714-28128/tutorial/356/objects/2/files/02_03.gif)
+![pic4](https://ibb.co/266kr7z
+https://ibb.co/WsWStQZ
+https://ibb.co/XFtxgL1
+https://ibb.co/8mCd3WR)
 
 ### Список литературы.
 [Основные понятия в ООП](https://medium.com/@annacherenshchykova/-98ffef738f1d)  
