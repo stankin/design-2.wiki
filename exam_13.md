@@ -142,3 +142,8 @@ public ActionResult OrderDone(int deliveryType) {…}
 5. [Сайт "Планерка.Школа креативности"](https://planerka.info/item/diagrammy-sostoyanij-diagrammy-avtomata-uml/)
 5. [Сайт "НОУ Интуит"](https://www.intuit.ru/studies/courses/1007/229/lecture/5954?page=4)
 5. [ Лекция "Основные понятия реляционных баз данных" - МГТУ им. Баумана](http://www.bmstu.ru/ps/~m_vinogradova/fileman/download/%D0%91%D0%B0%D0%B7%D1%8B%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2.pdf)
+
+_Выполнили:_
+
+[Бойкова А.С. (ИДБ-16-07)](https://github.com/BoykovaAS)                                                              
+[Семионова А.В. (ИДБ-16-05)](https://github.com/semionovaa)
