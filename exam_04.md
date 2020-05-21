@@ -101,9 +101,10 @@ services:
 Полиморфизм можно использовать при написании выпускной квалификационной работы. Например, при разработке автоматизированной системы контроля количества товара на складе или системы анализа эффективности систем криптографической защиты информации диаграмма деятельности может быть реализована различными методами.
 
 ## Список используемых источников:
-1. [Сайт Sites.Google](https://sites.google.com/site/anisimovkhv/learning/pris/lecture/tema9)
-2. [Сайт Studyfiles "Полиморфизм (программирование)."](https://studfiles.net/preview/5124065/)
-3. [Сайт Codenet "Инкапсуляция, полиморфизм, наследование"](http://www.codenet.ru/progr/cpp/ipn.php)
-4. [Сайт Академик "Экземпляр (программирование")](https://dic.academic.ru/dic.nsf/ruwiki/1208500)
-5. [GitHub flexberry.github.io](https://flexberry.github.io/ru/fd_activity-diagram.html)
-6. [Сайт IT-GOST.RU. Теория и практика UML. Диаграмма деятельности](http://it-gost.ru/articles/view_articles/96)
+1. [Сайт Intuit](https://www.intuit.ru/studies/courses/10/10/lecture/298?page=2)
+2. [Сайт Sites.Google](https://sites.google.com/site/anisimovkhv/learning/pris/lecture/tema9)
+3. [Сайт Studyfiles "Полиморфизм (программирование)."](https://studfiles.net/preview/5124065/)
+4. [Сайт Codenet "Инкапсуляция, полиморфизм, наследование"](http://www.codenet.ru/progr/cpp/ipn.php)
+5. [Сайт Академик "Экземпляр (программирование")](https://dic.academic.ru/dic.nsf/ruwiki/1208500)
+6. [GitHub flexberry.github.io](https://flexberry.github.io/ru/fd_activity-diagram.html)
+7. [Сайт IT-GOST.RU. Теория и практика UML. Диаграмма деятельности](http://it-gost.ru/articles/view_articles/96)
