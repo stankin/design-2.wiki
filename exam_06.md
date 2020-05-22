@@ -42,6 +42,7 @@
 Диаграмма объектов (англ. Object Diagram) в языке моделирования UML предназначена для демонстрации совокупности моделируемых объектов и связей между ними в фиксированный момент времени[5].
 Диаграмма объектов описывает конкретные экземпляры объектов и напрямую соотносится с диаграммой классов, которая даёт общее представление о конфигурации системы. Она используется для документирования структур данных и создания статических снимков состояний объектов принимая во внимание реальные экземпляры или прототипы. Динамику поведения объектов обычно изображают в виде последовательности таких диаграмм.
 
+![](http://www.plantuml.com/plantuml/png/TP0nJyCm48Nd-bUSka2HEcIjCZJj0W891YGMbYCsYLKxHdSE3C1_vsh7IX1YVFSztxtdFKUaE7gd-6I7DoJqq3faXa-rEc1xwYYCWpu65mYUUXkDMZL4uIDF3auiOWoa3Ir7toflQGRhqG4ohA48M4_mY1409WYJBF3ET4kOPO6FQDqCin8u7QY_jjkqRGVDxJqy3vUj2Ck082KrX5V0vDoei-jAtB9UtDV8y80KovCUtmquq_5iJBV-SKPX6zLRRS0R_sA8isWjjSuK4FkWUVw1AhLed9mXtCbWsV4tF4_MAKcT2rQIv8O19SJaoIqbqKObNY9NAWMlY_ppy89J_Fm-5zcRGO_U_G00)
 
 ## Список литературы   
 1. http://window.edu.ru/resource/124/47124/files/sssu068.pdf   
