@@ -2,97 +2,26 @@
                                              
 **<br> [Rational Unified Process](https://www.intuit.ru/studies/courses/1040/209/lecture/5382?page=3)** - это методология создания программного обеспечения, оформленная в виде размещаемой на Web базы знаний, которая снабжена поисковой системой.                            
                               
-<table border="1" cellspacing="0" class="MsoTableGrid" style="border-collapse:collapse; border:solid windowtext 1.0pt; margin-left:36.0pt">
-	<tbody>
-		<tr>
-			<td style="width:147.5pt">
-			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Части полного описания прецедента</span></span></span></h3>
-			</td>
-			<td style="width:147.5pt">
-			<h3 style="margin-left:0cm; margin-right:0cm; text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Изображение</span></span></span></h3>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Идентификатор прецедента</span></span></span></h3>
-			</td>
-			<td style="width:147.5pt">
-			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">----</span></span></span></h3>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Название прецедента</span></span></span></h3>
-			</td>
-			<td style="width:147.5pt">
-			<h3 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Эллипс с надписью</span></span></span></h3>
-			</td>
-		</tr>
-			<tr>
-			<td style="width:147.5pt">
-			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Контекст</span></span></span></h4>
-			</td>
-			<td style="width:147.5pt">
-			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">---</span></span></span></h4>
-			</td>
-		</tr>	
-		<tr>
-			<td style="width:147.5pt">
-			<h5 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Участники и цели</span></span></span></h5>
-			</td>
-			<td style="width:147.5pt">
-			<h4 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Человечек</span></span></span></h4>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h5 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Предусловия</span></span></span></h5>
-			</td>
-			<td style="width:147.5pt">
-			<h5 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Стрелка с надписью</span></span></span></h5>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Постусловия</span></span></h6>
-			</td>
-			<td style="width:147.5pt">
-			<h6 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Эллипс с надписью</span></span></span></h6>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h7 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Основной поток</span></span></span></h7>
-			</td>
-			<td style="width:147.5pt">
-			<h7 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Стрелка с надписью</span></span></span></h7>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h8 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Исключения</span></span></span></h8>
-			</td>
-			<td style="width:147.5pt">
-			<h8 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">---</span></span></span></h8>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h9 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Альтернативы</span></span></span></h9>
-			</td>
-			<td style="width:147.5pt">
-			<h9 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Стрелка с надписью</span></span></span></h9>
-			</td>
-		</tr>
-		<tr>
-			<td style="width:147.5pt">
-			<h10 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Временные параметры: Триггер (событие, стартующее прецедент), Номинальная частота повторения прецедента, Продолжительность прецедента</span></span></span></h10>
-			</td>
-			<td style="width:147.5pt">
-			<h10 style="text-align:center"><span style="color:#333333"><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">---</span></span></span></h10>
-			</td>
-		</tr>
-</table>
+**Диаграмма вариантов использования (англ. use case diagram) в UML** — диаграмма, которая отражает отношения между актёрами и прецедентами и которая является составной частью модели прецедентов, позволяющей описать систему на концептуальном уровне.
+
+**<br> [Прецедент](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%86%D0%B5%D0%B4%D0%B5%D0%BD%D1%82)** — часть функциональности моделируемой системы, благодаря которой пользователь может получить конкретный, измеримый и нужный ему результат. Прецедент соответствует отдельному сервису системы, определяет один из вариантов её использования и описывает типичный способ взаимодействия пользователя с системой. Варианты использования обычно применяются для спецификации внешних требований к системе.
+
+Основное назначение диаграммы — описание функциональности и поведения, позволяющее заказчику, конечному пользователю и разработчику совместно обсуждать проектируемую или существующую систему.
+
+При моделировании системы с помощью диаграммы прецедентов системный аналитик стремится:
+1)чётко отделить систему от её окружения;
+2)определить действующих лиц (актёров), их взаимодействие с системой и ожидаемую функциональность системы;
+3)определить в предметной области понятия, относящиеся к детальному описанию функциональности системы (то есть прецедентов).
+
+Для отражения модели прецедентов на диаграмме используются:
+1)рамки системы (англ. system boundary) — прямоугольник с названием в верхней части и эллипсами (прецедентами) внутри. Часто может быть опущен без потери полезной информации
+2)актёр (англ. actor) — стилизованный человечек, обозначающий набор ролей пользователя (понимается в широком смысле: человек, внешняя сущность, класс, другая система), взаимодействующего с некоторой сущностью (системой, подсистемой, классом). Актёры не могут быть связаны друг с другом (за исключением отношений обобщения/наследования),
+3)прецедент — эллипс с надписью, обозначающий выполняемые системой действия, приводящие к наблюдаемым актёрами результатам. 
+4)надпись - может быть именем или описанием (с точки зрения актёров) того, «что» делает система (а не «как»). 
+
+
+**Пример диаграммы**
+(https://studfile.net/html/2706/136/html_ECotvRoHf4.Je8O/img-xcMRue.png)
 
 **<br> [Очередь в теории массового обслуживания](https://r1ban.ru/likbez/TMO.htm)** - это множество заявок, поступивших в систему массового обслуживания (СМО), обслуживание которых ещё не началось по причине занятости всех приборов в системе.
 Любой системе массового обслуживания характерна структура, которая определяется составом элементов и функциональными связями.
