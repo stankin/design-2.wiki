@@ -42,7 +42,7 @@
          • с помощью связанного списка;          
          • с помощью реализации на двух стеках. 
 
-[Пример реализации очередей](https://codex.so/python-sockets)
+[Пример реализации очередей (класс метод)](https://codex.so/python-sockets)
 ```def start_server(self):
     self.server_thread.start()
     print("Server loop running in thread:", self.server_thread.name)
@@ -62,6 +62,16 @@ def get(self):
 
 def exists(self):
     return len(self.messages)
+```
+```def loop(self):
+    while True:
+        time.sleep(1)
+        while self.queue.exists():
+            self.handle(self.queue.get())
+
+def handle(self, message):
+    """    Prototype    """
+    pass
 ```
 **Первый способ** представляет очередь в виде массива и двух целочисленных переменных.
 Преимущества данного метода: возможна незначительная экономия памяти по сравнению со вторым способом; проще в разработке.
