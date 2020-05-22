@@ -51,6 +51,7 @@
 Следующей рассмотрим связь "многие ко многим". В данной связи объект имеет связь со многими другими объектами, и этот следующий другой объект имеет тоже множество связей.
 Пусть имеется множество классов.
 ![](https://github.com/anisimovap/anisimovap.github.io/blob/master/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2.JPG)
+
 Множество связанных объектов будет выглядеть следующим образом:
 
 ![](https://github.com/anisimovap/anisimovap.github.io/blob/master/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D0%9E%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BE%D0%B2.JPG)
