@@ -39,4 +39,4 @@
 
 5. https://wiki2.org/ru/Диаграмма_объектов
 
-6. https://studfiles.net/preview/962820/page:5/
+6. https://okoff.github.io/oop/Лекции/Лекции%203-4%2018.09.2018%20Проектная%20документация%20на%20АС.pdf
