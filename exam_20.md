@@ -60,7 +60,7 @@ BDD, на самом деле, является расширением TDD-по�
 ### Исходная диаграмма IDEF0
 ![Исходная диаграмма IDEF0](https://habrastorage.org/webt/iu/zv/7g/iuzv7grla8wgmfn2t-0-sxdhtl0.jpeg)
 ### Диаграмма прецедентов
-![Диаграмма прецедентов](https://habrastorage.org/webt/uw/ti/x3/uwtix3agabcdohvpkpctn3b0vsa.png)
+![Диаграмма прецедентов](https://habrastorage.org/webt/hl/i-/i1/hli-i15us43qrnosyloegsolccc.png)
 
 ## Основные способы и ограничения преобразования диаграмм IDEF0 в диаграммы прецедентов
 Вследствие того, что диаграммы вариантов использования являются аналогом диаграмм IDEF0 и DFD, методологии их разработки во многом совпадают.
