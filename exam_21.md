@@ -157,4 +157,5 @@
 
 **ИСТОЧНИКИ:**
 1. [UML](https://ru.wikipedia.org/wiki/UML)
-2. [Диаграмма деятельности.](https://it-gost.ru/articles/view_articles/96)
+2. [Сравнение DFD и UML](https://www.science-education.ru/ru/article/view?id=9745)
+3. [Диаграмма деятельности.](https://it-gost.ru/articles/view_articles/96)
