@@ -42,7 +42,7 @@
          • с помощью связанного списка;          
          • с помощью реализации на двух стеках. 
 
-[Пример реализации очередей (класс метод)](https://codex.so/python-sockets)
+[Пример реализации очередей (класс, метод)](https://codex.so/python-sockets)
 ```def start_server(self):
     self.server_thread.start()
     print("Server loop running in thread:", self.server_thread.name)
