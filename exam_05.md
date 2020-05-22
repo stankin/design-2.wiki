@@ -53,6 +53,7 @@
 **Третий способ** Методы очереди могут быть реализованы на основе двух стеков.
 Такой способ реализации наиболее удобен в качестве основы для построения персистентной очереди
 [Пример реализации очередей](https://codex.so/python-sockets)
+
 def start_server(self):
     self.server_thread.start()
     print("Server loop running in thread:", self.server_thread.name)
