@@ -53,7 +53,7 @@
 **Третий способ** Методы очереди могут быть реализованы на основе двух стеков.
 Такой способ реализации наиболее удобен в качестве основы для построения персистентной очереди
 [Пример реализации очередей](https://codex.so/python-sockets)
-`def start_server(self):
+``def start_server(self):
     self.server_thread.start()
     print("Server loop running in thread:", self.server_thread.name)
 
@@ -71,7 +71,7 @@ def get(self):
     return self.messages.pop()
 
 def exists(self):
-    return len(self.messages)`
+    return len(self.messages)``
 
 **<br> [Существуют следующие виды очередей](https://www.intuit.ru/studies/courses/648/504/lecture/11457?page=2)** 
    1. Односторонние (линейный список, в котором все операции вставки и удаления выполняются только на одном из концов списка);       
