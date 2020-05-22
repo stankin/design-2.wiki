@@ -41,6 +41,7 @@
          • с помощью одномерного массива;               
          • с помощью связанного списка;          
          • с помощью реализации на двух стеках. 
+
 [Пример реализации очередей](https://codex.so/python-sockets)
 ```def start_server(self):
     self.server_thread.start()
