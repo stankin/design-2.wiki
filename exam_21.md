@@ -41,24 +41,32 @@
 2. Отношение "многие к многим".
 
 Пример связи иерархией можно взять из структуры отчета ВКР. Пусть имеется "Раздел" с атрибутами "Номер" и "Наименование" и он будет являться родителем "Параграф" с атрибутами "Текст" и "Стиль" и самого себя.
+
 [Код UML](https://github.com/NLarin/github.io/blob/master/fileForBilet/1)
+
 ![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/NLarin/github.io/master/fileForBilet/1)
 
 
 Множество связанных объектов в данном примере выглядит следующим образом:
+
 [Код UML](https://github.com/NLarin/github.io/blob/master/fileForBilet/2)
-![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://github.com/NLarin/github.io/blob/master/fileForBilet/2)
+
+![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/NLarin/github.io/master/fileForBilet/2)
 
 Таким образом, в данной иерархической связи "Раздел" может входить в другой "Раздел" и т.д. 
 
 Следующей рассмотрим связь "многие ко многим". В данной связи объект имеет связь со многими другими объектами, и этот следующий другой объект имеет тоже множество связей.
 Пусть имеется множество классов.
+
 [Код UML](https://github.com/NLarin/github.io/blob/master/fileForBilet/3)
-![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://github.com/NLarin/github.io/blob/master/fileForBilet/3)
+
+![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/NLarin/github.io/master/fileForBilet/3)
 
 Множество связанных объектов будет выглядеть следующим образом:
+
 [Код UML](https://github.com/NLarin/github.io/blob/master/fileForBilet/4)
-![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://github.com/NLarin/github.io/blob/master/fileForBilet/4)
+
+![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/NLarin/github.io/master/fileForBilet/4)
 
 **ИСТОЧНИКИ:**
 1. [Анализ требований и проектирование систем. Разработка информационных систем с использованием UML.](http://www.williamspublishing.com/PDF/5-8459-0276-2/part8.pdf)
