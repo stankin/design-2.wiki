@@ -42,8 +42,8 @@
 
 Пример связи иерархией можно взять из структуры отчета ВКР. Пусть имеется "Раздел" с атрибутами "Номер" и "Наименование" и он будет являться родителем "Параграф" с атрибутами "Текст" и "Стиль" и самого себя.
 [Код UML](https://github.com/NLarin/github.io/blob/master/fileForBilet/1)
-![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://github.com/NLarin/github.io/blob/master/fileForBilet/1)
-![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/NLarin/github.io/master/umlData/2)
+![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/NLarin/github.io/master/fileForBilet/1)
+
 
 Множество связанных объектов в данном примере выглядит следующим образом:
 [Код UML](https://github.com/NLarin/github.io/blob/master/fileForBilet/2)
