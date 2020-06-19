@@ -111,5 +111,5 @@ _Рис. 2. Использование библиотек_
 * [IT-gost.ru: Теория и практика UML](http://www.it-gost.ru/articles/view_articles/94)
 * [Intuit.ru: Расширение языка UML](https://www.intuit.ru/studies/courses/32/32/lecture/1008?page=4)
 * [Intuit.ru: Основные понятия объектно-ориентированного подхода](https://www.intuit.ru/studies/courses/10/10/lecture/298?page=2)
-* [Ugatu.ru: Понятие Топологии](https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)
+* [Wikipedia.org: Понятие Топологии](https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BF%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F)
 ***
